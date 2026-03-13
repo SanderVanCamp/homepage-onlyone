@@ -1,0 +1,8 @@
+{
+  "name": "anvil/homepage-onlyone",
+  "type": "drupal-recipe",
+  "description": "Adds a Homepage content type and configures it as an Only One content type.",
+  "require": {
+    "drupal/onlyone": "^2.0"
+  }
+}

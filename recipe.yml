@@ -1,0 +1,6 @@
+name: 'Homepage Only One'
+description: 'Provides a Homepage content type and configures it to allow only one piece of content.'
+type: 'Content type'
+install:
+  - node
+  - onlyone
